@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+	"show_notification": false,
+	"ccore_item_condition": "minecraft:short_grass",
+    "ingredients": [
+        "minecraft:short_grass",
+        "minecraft:short_grass"
+    ],
+    "result": {
+        "count": 1,
+        "id": "minecraft:tall_grass"
+    }
+}

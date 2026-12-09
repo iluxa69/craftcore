@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"show_notification": false,
+	"category": "building",
+	"group": "packed_ice_brick_stairs",
+	"key": {
+		"#": "minecraft:packed_ice_bricks"
+	},
+	"pattern": [
+		"#  ",
+		"## "
+	],
+	"result": {
+		"count": 2,
+		"id": "minecraft:packed_ice_brick_stairs"
+	}
+}
